@@ -119,10 +119,12 @@ Die geplante Funktionalität "Scroll-Snap" (Einrasten bei bestimmten Sektionen) 
 
 - Test der Funktionalität der Seite mittels "Entwicklertools" in unterschiedlichen Browsern (Chrome, Firefox und Edge)
 - Test des responsiven Verhaltens mithilfe der "Entwicklertools" im Browser (Desktop, Tablet und Smartphones)
-- Einsatz der Lighthouse-Funktion (über Entwicklertools im Browser) mit folgendem Ergebnis:
-  - Accessibility: 91/100
-  - Best Practices: 92/100
+- Einsatz der Lighthouse-Funktion (über Entwicklertools im Chrome-Browser) mit folgendem Ergebnis:
+   - Best Practices: 100/100 im hellen und dunklen Modus
+   - Accessibility: 96/100 im hellen und dunklen Modus
+   - Performance: 100/100 im hellen und dunklen Modus
 - Bedienung über Tastatur (Tab-Taste) wurde getestet; die natürliche Reihenfolge der Links, Buttons und Inputfeldern wird eingehalten. Des Weiteren wird ein farbiger Rahmen um die aktuelle Auswahl angezeigt
+- Tests auf Barrierefreiheit über Online-Tool "WAVE" sowie Screenreader-App "NVDA" (Windows 11)
 
 ### Verwendete Browser unter Windows 11
 
