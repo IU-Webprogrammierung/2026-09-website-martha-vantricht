@@ -124,10 +124,20 @@ Die geplante Funktionalität "Scroll-Snap" (Einrasten bei bestimmten Sektionen) 
   - Best Practices: 92/100
 - Bedienung über Tastatur (Tab-Taste) wurde getestet; die natürliche Reihenfolge der Links, Buttons und Inputfeldern wird eingehalten. Des Weiteren wird ein farbiger Rahmen um die aktuelle Auswahl angezeigt
 
-### Verwendete Browser
-- Ergänzung!!
+### Verwendete Browser unter Windows 11
 
+#### Desktop
+- Google Chrome, Version 158.0.8127.89 (Offizieller Build) (64-Bit)
+- Mozilla Firefox, Version 160.0.1 (64-Bit)
+- Microsoft Edge, Version 158.0.4370.45 (Offizielles Build) (64-Bit)
 
+#### Smartphone  (Samsung Galaxy A52)
+- Google Chrome, Version 158.0.8127.44
+- Samsung Browser, Version 31.0.0.81
+
+#### Tablet (Samsung Galaxy Tab A8)
+- Google Chrome, Version 158.0.8127.42
+- Samsung Browser, Version 31.0.0.81
 
 
 ## Git-Workflow / Projektphasen
