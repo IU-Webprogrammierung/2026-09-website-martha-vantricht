@@ -219,7 +219,7 @@ main {
 } 
 
 
-:root[data-theme="dark"] #works, #works article {
+:root[data-theme="dark"] #works {
     background-color: var(--color-black);
     color: var(--color-offwhite);
 
