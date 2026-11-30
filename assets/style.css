@@ -1,5 +1,5 @@
 :root {
-    --color-dark: #4C5454;
+    --color-dark: #474e4e;
     --color-cream: #f0eeeb;
     --color-turquoise: #5f9d9e; /*549ba0*/
     --color-coral: #FF6663;
@@ -292,10 +292,6 @@ footer {
         width: 40%;
         padding-left: 3rem;
     }
-
-
-
-
 
     p {
         line-height: 1.5;
