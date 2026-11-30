@@ -1,19 +1,21 @@
 :root {
     --color-dark: #474e4e;
     --color-cream: #f0eeeb;
-    --color-turquoise: #5f9d9e; /*549ba0*/
+    --color-turquoise: #5f9d9e;
+    /*549ba0*/
     --color-coral: #FF6663;
     --color-white: #FFFFFF;
     --color-black: #000000;
     --color-grey: #c1c1c1;
-    --color-offwhite: #EFE7EB; 
+    --color-offwhite: #EFE7EB;
     --color-imgbg: #F8F6F0;
-    --color-accentblue: #7bb2b6; 
+    --color-accentblue: #7bb2b6;
     --color-lightgrey: #cccccc;
 
     --font-heading: "Playfair Display", serif;
     --font-text: "Inter", sans-serif;
-    --font-display: "Bebas Neue", sans-serif;     /* aktuell nicht verwendet, ggf. Deko für später*/
+    --font-display: "Bebas Neue", sans-serif;
+    /* aktuell nicht verwendet, ggf. Deko für später*/
     --font-logo: "Playfair Display-Bold", serif;
 }
 
@@ -23,7 +25,7 @@
     :focus-visible {
         outline: 2px solid var(--color-turquoise);
         outline-offset: 2px;
-        }
+    }
 }
 
 img {
@@ -41,7 +43,6 @@ img {
     src: url("../assets/fonts/PlayfairDisplay-Bold.ttf") format("truetype");
 }
 
-
 @font-face {
     font-family: "Inter";
     src: url("../assets/fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
@@ -58,7 +59,8 @@ img {
 
 /*  Styling von Body u. Allgemeines  */
 
-html, body {
+html,
+body {
     scroll-behavior: smooth;
     scroll-padding-top: 70px;
     background-color: var(--color-grey);
@@ -76,11 +78,16 @@ html, body {
 
 header {
     position: sticky;
-    top: 0 !important;      /* Offset, otherwise it won't stick! */   
-    z-index: 1000;          /* Damit Header über allen anderen Elementen liegt */
-    display: flex;          /* Ordnet nebeneinander an */
-    align-items: center;    /* Zentriert die Elemente vertikal */
-    justify-content: space-between;         /* Verteilt Logo links und Navigation rechts */
+    top: 0 !important;
+    /* Offset, otherwise it won't stick! */
+    z-index: 1000;
+    /* Damit Header über allen anderen Elementen liegt */
+    display: flex;
+    /* Ordnet nebeneinander an */
+    align-items: center;
+    /* Zentriert die Elemente vertikal */
+    justify-content: space-between;
+    /* Verteilt Logo links und Navigation rechts */
     padding: 1rem;
     border-bottom: 2px solid var(--color-offwhite);
     background-color: var(--color-white);
@@ -90,13 +97,13 @@ header {
         font-weight: bold;
         font-size: 2.7rem;
         padding-left: 2rem;
-   
+
         a {
             text-decoration: none;
             color: var(--color-dark);
         }
 
-        a:hover  {
+        a:hover {
             color: var(--color-black);
             transition: color 0.4s ease, transform 0.3s ease;
         }
@@ -132,14 +139,13 @@ footer {
     padding: 2rem;
     border-top: 4px solid var(--color-cream);
     width: 100%;
-    align-items: center; 
+    align-items: center;
 
     p {
         color: var(--color-white);
         font-size: 10pt;
         margin-top: 50px;
         margin-left: 10px;
-
     }
 
     ul,
@@ -149,7 +155,6 @@ footer {
         padding-left: 20px;
         margin-top: 5px;
         margin-left: 5px;
-
     }
 
     a {
@@ -180,10 +185,13 @@ footer {
             justify-content: center;
             opacity: 0;
             visibility: hidden;
-            width: 44px;         /* Breite des Buttons */
-            height: 44px;        /* Höhe des Buttons */
-            border-radius: 50%;  /* Macht den Button perfekt rund */
-            background-color: var(--color-turquoise); 
+            width: 44px;
+            /* Breite des Buttons */
+            height: 44px;
+            /* Höhe des Buttons */
+            border-radius: 50%;
+            /* Macht den Button perfekt rund */
+            background-color: var(--color-turquoise);
             transition: background-color 0.3s ease, transform 0.2s ease;
         }
 
@@ -193,24 +201,30 @@ footer {
         }
 
         svg {
-            fill: var(--color-white);       /* Farbe des Pfeils */
-            width: 20px;         /* Größe des Pfeils  */
+            fill: var(--color-white);
+            /* Farbe des Pfeils */
+            width: 20px;
+            /* Größe des Pfeils  */
             height: 20px;
         }
 
         a:hover {
-            background-color: var(--color-black); /* Dunklerer Ton beim Hover */
-            transform: translateY(-3px); /* Button hüpft minimal nach oben */
+            background-color: var(--color-black);
+            /* Dunklerer Ton beim Hover */
+            transform: translateY(-3px);
+            /* Button hüpft minimal nach oben */
         }
     }
 
 }
 
 
-#header-nav {           /*  ID "header-nav" eingeführt, da sonst von Footer-Navi die Eigeschaften überschrieben werden */
+#header-nav {
+    /*  ID "header-nav" eingeführt, da sonst von Footer-Navi die Eigeschaften überschrieben werden */
     padding: 10px;
     display: flex;
-    gap: 1.5rem;      /* Abstand zwischen den Links */
+    gap: 1.5rem;
+    /* Abstand zwischen den Links */
     margin-left: auto;
 
 
@@ -237,21 +251,20 @@ footer {
     }
 }
 
-  /* Toggle-Button: für Dark Mode */
-    #themeToggle {
-        cursor: pointer;
-        padding: 8px;
-        border: 1px solid var(--color-grey);
-        border-radius: 10px;
-        background: var(--color-white);
+/* Toggle-Button: für Dark Mode */
+#themeToggle {
+    cursor: pointer;
+    padding: 8px;
+    border: 1px solid var(--color-grey);
+    border-radius: 10px;
+    background: var(--color-white);
 
-        #themeIcon {
-            width: 24px;
-            height: 24px;
-            opacity: 0.7;
-        }
-
+    #themeIcon {
+        width: 24px;
+        height: 24px;
+        opacity: 0.7;
     }
+}
 
 
 /*  Styling der Sektionen  */
@@ -315,7 +328,7 @@ footer {
 
     a:hover {
         background-color: var(--color-coral);
-        
+
     }
 }
 
@@ -450,15 +463,15 @@ footer {
                 color: var(--color-accentblue);
                 padding: 0.2em;
                 letter-spacing: 0.1rem;
-                }
+            }
 
             h4 {
                 font-family: var(--font-heading);
                 color: var(--color-creme);
                 font-size: 1.1rem;
                 letter-spacing: 0.1rem;
-            }   
-            
+            }
+
             a {
                 padding: 10px 20px;
                 background-color: var(--color-turquoise);
@@ -523,13 +536,13 @@ footer {
             min-width: 0;
             overflow: hidden;
             transition: transform 0.25s ease, box-shadow 0.25s ease;
-            }
+        }
 
         figure:hover {
             transform: translateY(-4px);
             background-color: var(--color-white);
             box-shadow: 0 10px 24px rgb(76 84 84 / 15%);
-            }
+        }
 
         img {
             display: block;
@@ -539,79 +552,78 @@ footer {
             border-radius: 4px;
             object-fit: cover;
         }
-
     }
 }
 
-  /*    Einbau der Lightbox für vergrößerte Bilder  */
-    .lightbox {
-        position: fixed;
-        border: 0;
-        padding: 3.5rem 4rem 2rem;
-        max-width: 90vw;
-        max-height: 90dvh;
-        width: 100%;
-        height: 100%;
-        background: rgb(30 34 34 / 94%);
-        color: var(--color-imgbg);
-        overflow: hidden;
-    }
+/*    Einbau der Lightbox für vergrößerte Bilder  */
+.lightbox {
+    position: fixed;
+    border: 0;
+    padding: 3.5rem 4rem 2rem;
+    max-width: 90vw;
+    max-height: 90dvh;
+    width: 100%;
+    height: 100%;
+    background: rgb(30 34 34 / 94%);
+    color: var(--color-imgbg);
+    overflow: hidden;
+}
 
-    .lightbox[open] {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
+.lightbox[open] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
-    .lightbox::backdrop {
-        background: rgb(30 34 34 / 94%);
-    }
+.lightbox::backdrop {
+    background: rgb(30 34 34 / 94%);
+}
 
-    .lightbox-image {
-        display: block;
-        max-width: 100%;
-        max-height: calc(100dvh - 8rem);
-        width: auto;
-        height: auto;
-        object-fit: contain;
-        border-radius: 4px;
-    }
+.lightbox-image {
+    display: block;
+    max-width: 100%;
+    max-height: calc(100dvh - 8rem);
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 4px;
+}
 
-    .lightbox button {
-        position: absolute;
-        border: 0;
-        background: transparent;
-        color: var(--color-imgbg);
-        font-size: 2rem;
-        cursor: pointer;
-        padding: 0.5rem;
-    }
+.lightbox button {
+    position: absolute;
+    border: 0;
+    background: transparent;
+    color: var(--color-imgbg);
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 0.5rem;
+}
 
-    .lightbox-close {
-        top: 0.75rem;
-        right: 1rem;
-    }
+.lightbox-close {
+    top: 0.75rem;
+    right: 1rem;
+}
 
-    .lightbox-prev {
-        left: 0.5rem;
-        top: 50%;
-        transform: translateY(-50%);
-    }
+.lightbox-prev {
+    left: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
 
-    .lightbox-next {
-        right: 0.5rem;
-        top: 50%;
-        transform: translateY(-50%);
-    }
+.lightbox-next {
+    right: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
 
-    .lightbox-counter {
-        position: absolute;
-        bottom: 0.5rem;
-        left: 0;
-        width: 100%;
-        text-align: center;
-        font-size: 0.8rem;
-    }
+.lightbox-counter {
+    position: absolute;
+    bottom: 0.5rem;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 0.8rem;
+}
 
 
 #contact {
@@ -656,8 +668,7 @@ footer {
         border-radius: 3%;
         line-height: 1.5;
         padding: 30px;
-
-    }    
+    }
 
     .contact-form {
         display: grid;
@@ -703,9 +714,9 @@ footer {
     display: block;
     background-color: var(--color-cream);
     padding: 4rem;
-    
 
-    
+
+
     h1 {
         font-family: var(--font-heading);
         font-size: 2.5em;
@@ -718,7 +729,8 @@ footer {
     }
 
 
-    p, address {
+    p,
+    address {
         line-height: 1.5;
         padding: 0.5em;
         justify-content: left;
@@ -765,14 +777,16 @@ footer {
 
 /* Styling für Scroll-Reveal-Effekt */
 
-.reveal {    /* Grundzustand */
+.reveal {
+    /* Grundzustand */
     opacity: 0;
     transform: translateY(20px);
     transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
 
-.reveal.visible {    /* Element wird sichtbar */
+.reveal.visible {
+    /* Element wird sichtbar */
     opacity: 1;
     transform: translateY(0);
 }

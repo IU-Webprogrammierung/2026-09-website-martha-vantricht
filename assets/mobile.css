@@ -3,20 +3,23 @@
 /* Tablet-Anpassungen */
 @media (max-width: 1024px) {
 
-.all-content {
-    padding:2rem;
-    font-size: 0.9rem;
-}
+    .all-content {
+        padding: 2rem;
+        font-size: 0.9rem;
+    }
 
-  /* Allgemeine Abstände */
-    #about, #works, #foto, #contact {
+    /* Allgemeine Abstände */
+    #about,
+    #works,
+    #foto,
+    #contact {
         padding: 2.5rem;
     }
 
     /* Header */
     header {
         padding: 0.8rem;
-    
+
 
         .brand {
             font-size: 2rem;
@@ -31,13 +34,13 @@
         #header-nav a {
             font-size: 0.85rem;
         }
-    }    
+    }
 
-/* Hero */
-    #hero  {
+    /* Hero */
+    #hero {
         min-height: 20vh;
         background-size: cover;
-     
+
         .hero-content {
             background-color: color-mix(in srgb, var(--color-cream) 85%, transparent);
             border-radius: 10px;
@@ -47,13 +50,13 @@
 
         }
 
-    }   
+    }
 
     /* Über mich */
     #about {
         column-gap: 2.5rem;
         grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-    
+
         img {
             max-width: 85% !important;
             margin-left: 1rem;
@@ -64,7 +67,7 @@
         }
     }
 
- /* Arbeiten: drei auf zwei Spalten */
+    /* Arbeiten: drei auf zwei Spalten */
     #works .work-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1.5rem;
@@ -81,13 +84,17 @@
         grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
         gap: 1.5rem;
 
-        p, ul, li, label {
+        p,
+        ul,
+        li,
+        label {
             font-size: 1rem;
             padding-left: 0;
         }
     }
 
-    footer, footer p {
+    footer,
+    footer p {
         padding: 20px 10px;
         font-size: 9pt;
         margin-top: 0;
@@ -95,15 +102,19 @@
         .back-to-top {
             margin-left: auto;
             padding-right: 30px;
-        
+
             a {
-                width: 40px;         /* Breite des Buttons */
-                height: 40px;        /* Höhe des Buttons */
+                width: 40px;
+                /* Breite des Buttons */
+                height: 40px;
+                /* Höhe des Buttons */
             }
 
             svg {
-                fill: var(--color-white);       /* Farbe des Pfeils */
-                width: 20px;         /* Größe des Pfeils  */
+                fill: var(--color-white);
+                /* Farbe des Pfeils */
+                width: 20px;
+                /* Größe des Pfeils  */
                 height: 20px;
             }
         }
@@ -112,23 +123,26 @@
 }
 
 
-    /* Smartphone-Anpassungen */
+/* Smartphone-Anpassungen */
 @media (max-width: 767px) {
 
-:root {
-    --font-h1: clamp(2rem, 3.5vw, 2.8rem);
-    --font-h2: clamp(1.5rem, 2.5vw, 2rem);
-    --font-h3: clamp(1.15rem, 1.8vw, 1.4rem);
-    --font-body: clamp(0.9rem, 1vw, 1rem);
-}
+    :root {
+        --font-h1: clamp(2rem, 3.5vw, 2.8rem);
+        --font-h2: clamp(1.5rem, 2.5vw, 2rem);
+        --font-h3: clamp(1.15rem, 1.8vw, 1.4rem);
+        --font-body: clamp(0.9rem, 1vw, 1rem);
+    }
 
-.all-content {
-    padding: 1.4rem;
-    font-size: 0.9rem;
-}
+    .all-content {
+        padding: 1.4rem;
+        font-size: 0.9rem;
+    }
 
- /* Allgemeine Abstände */
-    #about, #works, #foto, #contact {
+    /* Allgemeine Abstände */
+    #about,
+    #works,
+    #foto,
+    #contact {
         padding: 1.25rem;
         font-size: var(--font-body);
     }
@@ -187,8 +201,8 @@
         padding: 8px 10px;
         font-size: 0.8rem;
     }
-    
-    
+
+
     /* Hero-Sektion */
     #hero {
         min-height: 30vh;
@@ -227,20 +241,23 @@
             padding: 8px 18px;
             font-size: 0.9rem;
         }
-    }    
+    }
 
-/* Über mich: untereinander */
+    /* Über mich: untereinander */
     #about {
         grid-template-columns: 1fr;
         gap: 1.5rem;
 
- 
-        h2, article, figure {
+
+        h2,
+        article,
+        figure {
             grid-area: auto;
             font-size: var(--font-h2);
         }
 
-        article, article p {
+        article,
+        article p {
             font-size: var(--font-body);
         }
 
@@ -254,7 +271,7 @@
         }
     }
 
- /* Arbeiten: eine Spalte */
+    /* Arbeiten: eine Spalte */
     #works .work-grid {
         grid-template-columns: 1fr;
     }
@@ -276,7 +293,7 @@
     #contact {
         grid-template-columns: 1fr;
         line-height: 1.5;
-    
+
 
         .contact-info,
         .contact-container {
@@ -293,9 +310,10 @@
             width: auto;
             max-width: 100%;
         }
-    }  
-    
-    footer, footer p {
+    }
+
+    footer,
+    footer p {
         padding: 15px 5px;
         font-size: 8pt;
 
@@ -306,24 +324,27 @@
         .back-to-top {
             margin-left: auto;
             padding-right: 15px;
-        
+
             a {
-                width: 36px;         /* Breite des Buttons */
-                height: 36px;        /* Höhe des Buttons */
+                width: 36px;
+                /* Breite des Buttons */
+                height: 36px;
+                /* Höhe des Buttons */
             }
 
             svg {
-                fill: var(--color-white);       /* Farbe des Pfeils */
-                width: 18px;         /* Größe des Pfeils  */
+                fill: var(--color-white);
+                /* Farbe des Pfeils */
+                width: 18px;
+                /* Größe des Pfeils  */
                 height: 18px;
             }
-
         }
     }
 }
 
 
-    /* Anpassungen kleinere Bildschirme unter 623px */
+/* Anpassungen kleinere Bildschirme unter 623px */
 @media (max-width: 622px) {
 
     /* Hero-Sektion */
@@ -333,7 +354,7 @@
         background-repeat: no-repeat;
         background-attachment: scroll;
         padding: 0.6rem;
-        
+
         .hero-content {
             background-color: color-mix(in srgb, var(--color-cream) 75%, transparent);
             border-radius: 5px;
@@ -342,7 +363,5 @@
             font-size: var(--font-body);
             text-wrap: balance;
         }
-
     }
-
 }

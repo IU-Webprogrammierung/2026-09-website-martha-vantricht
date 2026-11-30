@@ -1,5 +1,3 @@
-/* Dunkles Theme - Farbwerte in :root bleiben gleich, Bezeichnungen in Klassen usw. ändern sich! */
-
 :root[data-theme="dark"] {
     /* Allgemeine Farben überschreiben */
 
@@ -12,7 +10,8 @@
     --color-realwhite: #ffffff;
     --color-black: #242929;
     --color-lightblack: #626969;
-    --color-grey: #42494b;   /* A5AAAA  */
+    --color-grey: #42494b;
+    /* A5AAAA  */
     --color-offwhite: #D9D4D5;
     --color-imgbg: #454B49;
     --color-accentblue: #91C5C7;
@@ -29,17 +28,16 @@
     .brand {
 
         a {
-        color: var(--color-offwhite);
+            color: var(--color-offwhite);
         }
 
         a:hover {
-        color: var(--color-turquoise);
+            color: var(--color-turquoise);
         }
     }
 
     #themeToggle {
         color: var(--color-offwhite);
-
     }
 }
 
@@ -53,7 +51,8 @@ main {
 :root[data-theme="dark"] #about {
     color: var(--color-white);
 
-    h1, h2 {
+    h1,
+    h2 {
         color: var(--color-white);
     }
 
@@ -71,7 +70,8 @@ main {
 :root[data-theme="dark"] #foto {
     color: var(--color-offwhite);
 
-    h1, h2 {
+    h1,
+    h2 {
         color: var(--color-white);
     }
 
@@ -106,7 +106,7 @@ main {
         background-color: var(--color-cream);
     }
 
-    input, 
+    input,
     textarea,
     button {
         border: 1px solid var(--color-lightgrey);
@@ -174,21 +174,22 @@ main {
     opacity: 0.95;
     background-color: var(--color-black);
 
-    
+
     .hero-title {
         color: var(--color-offwhite);
     }
-    
+
     .hero-content {
         background-color: color-mix(in srgb, var(--color-black) 80%, transparent);
         text-wrap: balance;
 
 
-        & h1, p {
+        & h1,
+        p {
             color: var(--color-offwhite);
         }
     }
-    
+
     .hero-highlight {
         color: var(--color-turquoise);
     }
@@ -209,14 +210,14 @@ main {
 :root[data-theme="dark"] #header-nav {
 
     a {
-          color: var(--color-offwhite);
+        color: var(--color-offwhite);
     }
 
     a:hover {
         color: var(--color-realwhite);
         background-color: var(--color-darkturquoise);
     }
-} 
+}
 
 
 :root[data-theme="dark"] #works {
@@ -241,6 +242,7 @@ main {
     }
 }
 
+
 :root[data-theme="dark"] .all-content {
 
     h1 {
@@ -256,7 +258,8 @@ main {
         color: var(--color-turquoise);
     }
 
-    address, p {
+    address,
+    p {
         color: var(--color-white);
     }
 

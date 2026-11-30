@@ -6,14 +6,13 @@
     --color-white: #FFFFFF;
     --color-black: #000000;
     --color-grey: #c1c1c1;
-    --color-offwhite: #EFE7EB; 
+    --color-offwhite: #EFE7EB;
     --color-imgbg: #F8F6F0;
-    --color-accentblue: #7bb2b6; 
+    --color-accentblue: #7bb2b6;
     --color-lightgrey: #cccccc;
 
     --font-heading: "Playfair Display", serif;
     --font-text: "Inter", sans-serif;
-
 }
 
 
@@ -63,11 +62,11 @@
         border: 1px solid var(--color-grey);
     }
 
-            li {
-            display: inline-flex;
-            list-style-type: none;
-            padding: 5px;
-            }  
+    li {
+        display: inline-flex;
+        list-style-type: none;
+        padding: 5px;
+    }
 }
 
 
@@ -198,28 +197,28 @@ section {
 
 @media (max-width: 1024px) {
 
-section {
-    padding: 1.2rem;
-    text-wrap: balance;
-}
+    section {
+        padding: 1.2rem;
+        text-wrap: balance;
+    }
 
-.eyebrow {
-    font-size: 0.7rem;
-}
+    .eyebrow {
+        font-size: 0.7rem;
+    }
 
-.projekt-content {
-    padding: 1.2rem;
+    .projekt-content {
+        padding: 1.2rem;
+    }
 
-}
     .project-hero {
         padding: 0.8rem;
         display: flex;
 
-             li {
+        li {
             display: inline-flex;
             list-style-type: none;
             padding: 5px;
-        }  
+        }
     }
 
     .project-description {
@@ -231,12 +230,11 @@ section {
         height: auto;
     }
 
-.project-figure {
-    align-items: center;
-    max-width: 80%;
-    height: auto;
-}
-
+    .project-figure {
+        align-items: center;
+        max-width: 80%;
+        height: auto;
+    }
 }
 
 
@@ -246,32 +244,32 @@ section {
 
 @media (max-width: 767px) {
 
-section {
-    padding: 0.8rem;
-    text-wrap: balance;
+    section {
+        padding: 0.8rem;
+        text-wrap: balance;
 
-    h1 {
-        font-size: 2.3rem;
+        h1 {
+            font-size: 2.3rem;
+        }
     }
-}
 
-.eyebrow {
-    font-size: 0.6rem;
-}
+    .eyebrow {
+        font-size: 0.6rem;
+    }
 
-.projekt-sektionnr {
-    font-size: 0.8rem;
-}
+    .projekt-sektionnr {
+        font-size: 0.8rem;
+    }
 
-.project-hero img {
-    max-width: 50%;
-    height: auto;
-}
+    .project-hero img {
+        max-width: 50%;
+        height: auto;
+    }
 
-.projekt-content {
-    padding: 1.1rem;
-    display: grid;
-}
+    .projekt-content {
+        padding: 1.1rem;
+        display: grid;
+    }
 
     .project-hero,
     .project-description {
@@ -288,7 +286,7 @@ section {
             display: inline-flex;
             list-style-type: none;
             padding: 6px;
-        }       
+        }
     }
 
     .project-overview,
@@ -311,23 +309,21 @@ section {
         height: auto;
     }
 
-.project-figure img {
-    width: 100%;
-    height: auto;
-
-}
+    .project-figure img {
+        width: 100%;
+        height: auto;
+    }
 
 }
 
 @media (max-width: 359px) {
 
-.project-hero {
-    gap: 0;
-}
+    .project-hero {
+        gap: 0;
+    }
 
     .project-hero img {
         visibility: hidden;
         margin: 0;
-
     }
 }
