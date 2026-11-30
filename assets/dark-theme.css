@@ -310,3 +310,10 @@ main {
         border: 1px solid var(--color-grey);
     }
 }
+
+:root[data-theme="dark"] .menu-toggle {
+
+    span {
+        background-color: var(--color-offwhite);
+    }
+}
