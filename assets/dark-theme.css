@@ -135,7 +135,7 @@ main {
     border-top: 4px solid var(--color-lightgrey);
 
     p {
-        color: var(--color-lightgrey);
+        color: var(--color-white);
     }
 
     a {

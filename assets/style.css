@@ -1,7 +1,7 @@
 :root {
     --color-dark: #4C5454;
     --color-cream: #f0eeeb;
-    --color-turquoise: #549BA0;
+    --color-turquoise: #5f9d9e; /*549ba0*/
     --color-coral: #FF6663;
     --color-white: #FFFFFF;
     --color-black: #000000;
@@ -135,7 +135,7 @@ footer {
     align-items: center; 
 
     p {
-        color: var(--color-cream);
+        color: var(--color-white);
         font-size: 10pt;
         margin-top: 50px;
         margin-left: 10px;
