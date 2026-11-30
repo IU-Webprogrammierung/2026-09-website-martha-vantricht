@@ -164,12 +164,12 @@ Die geplante Funktionalität "Scroll-Snap" (Einrasten bei bestimmten Sektionen) 
 
 **1. JavaScript und asynchrones Laden von Komponenten**
 - Herausforderung: Funktionen wurden ausgeführt, bevor Header oder Footer durch `fetch()` geladen waren.
-- Learning: defer wartet nicht auf nachgeladene HTML-Komponenten.
+- Learning: `defer` wartet nicht auf nachgeladene HTML-Komponenten.
 - Lösung: Funktionen erst nach dem Einfügen der jeweiligen Komponente initialisieren.
 
 **2. Event Listener und Funktionsaufrufe**
 - Herausforderung: Das Hamburger-Menü funktionierte nach der Dark-Mode-Erweiterung nicht mehr richtig.
-- Learning: Doppelte Initialisierung kann dazu führen, dass Event Listener mehrfach ausgelöst werden.
+- Learning: Eine doppelte Initialisierung kann dazu führen, dass Event Listener mehrfach ausgelöst werden.
 - Lösung: Initialisierung wurde bereinigt und die Funktionen nur einmal aufgerufen.
 
 **3. Dark Mode**
@@ -193,11 +193,11 @@ Die geplante Funktionalität "Scroll-Snap" (Einrasten bei bestimmten Sektionen) 
 - Learning: Weiterhin die verschiedenen Testmöglichkeiten wie Entwicklertools der Browser etc. nutzen und nicht nur auf einen beschränken.
 
 **7. Git und GitHub**
-- Learning: Änderungen nicht nur in main entwickeln, sondern eigene Feature-Branches verwenden.
+- Learning: Änderungen nicht nur in **main** entwickeln, sondern eigene Feature-Branches verwenden.
 - Learning: Als "github-Neuling" wurde der Workflow für Feature-Branches erst später verfolgt, da keine großen Features geplant waren. Dies hat jedoch die Arbeit eher erleichtert.
 
 **8. Sonstiges**
-- Durch viele Recherchen im Internet wurde Wissen über HTML5, CSS3, Konzeption usw. aufgefrischt sowie neu erlernt
+- Durch umfangreiche Recherchen im Internet wurde Wissen über HTML5, CSS3, Konzeption, Barrierefreiheit erneut aufgebaut bzw. ausgeweitet
 
 
 ## Autor
