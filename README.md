@@ -197,7 +197,7 @@ Die geplante Funktionalität "Scroll-Snap" (Einrasten bei bestimmten Sektionen) 
 - Learning: Als "github-Neuling" wurde der Workflow für Feature-Branches erst später verfolgt, da keine großen Features geplant waren. Dies hat jedoch die Arbeit eher erleichtert.
 
 **8. Sonstiges**
-- Durch viele Recherchen im Internet wurde viel Wissen über HTML5, CSS3, Konzeption usw. aufgefrischt und neu gelernt
+- Durch viele Recherchen im Internet wurde Wissen über HTML5, CSS3, Konzeption usw. aufgefrischt sowie neu erlernt
 
 
 ## Autor
